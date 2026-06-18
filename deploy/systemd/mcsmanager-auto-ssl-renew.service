@@ -1,0 +1,7 @@
+[Unit]
+Description=MCSManager Auto SSL Manager renewal job
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/MCSMSSLAuto
+ExecStart=/usr/bin/python3 -m app.cli renew --sync

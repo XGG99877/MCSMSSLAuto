@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily MCSManager Auto SSL Manager renewal
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+
+[Install]
+WantedBy=timers.target
