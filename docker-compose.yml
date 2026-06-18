@@ -1,0 +1,11 @@
+services:
+  mcsmanager-auto-ssl:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./config:/app/config
+      - ./certs:/app/certs
+      - ./ca:/app/ca
+      - ./database:/app/database
+      - ~/.ssh:/root/.ssh:ro

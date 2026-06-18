@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+/database/*.db
+/database/*.db-*
+/ca/*.key
+/ca/*.pem
+/ca/*.srl
+/certs/*
+!/certs/.gitkeep
+/database/*
+!/database/.gitkeep

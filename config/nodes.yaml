@@ -1,0 +1,19 @@
+nodes:
+  - name: node-linux-1
+    host: 192.168.1.10
+    platform: linux
+    ssh_port: 22
+    username: root
+    cert_path: /opt/mcsmanager/web/ssl/cert.pem
+    key_path: /opt/mcsmanager/web/ssl/key.pem
+    restart_command: systemctl restart mcsmanager
+    enabled: false
+  - name: node-windows-1
+    host: 192.168.1.20
+    platform: windows
+    ssh_port: 22
+    username: Administrator
+    cert_path: C:/MCSManager/ssl/cert.pem
+    key_path: C:/MCSManager/ssl/key.pem
+    restart_command: Restart-Service MCSManager
+    enabled: false
